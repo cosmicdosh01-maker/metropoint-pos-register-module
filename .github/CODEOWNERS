@@ -41,9 +41,9 @@
 /src/main/java/com/inventory/pos/invoices/ui/InvoicesNav.java               @Liquidity12   # shared file
 
 # ---------- Salami Benjamin Boluwatife (F/ND/25/3210285), Group 6 member ----------
-/src/main/java/com/inventory/pos/register/ui/Cart.java              @USERNAME_SALAMI   # REG-2
-/src/test/java/com/inventory/pos/register/ui/CartTest.java          @USERNAME_SALAMI   # REG-2
-/src/main/java/com/inventory/pos/register/ui/ProductCatalogue.java  @USERNAME_SALAMI   # REG-3
+/src/main/java/com/inventory/pos/register/ui/Cart.java              @salamibenbolu-ui   # REG-2
+/src/test/java/com/inventory/pos/register/ui/CartTest.java          @salamibenbolu-ui   # REG-2
+/src/main/java/com/inventory/pos/register/ui/ProductCatalogue.java  @salamibenbolu-ui   # REG-3
 
 # ---------- Abibat Foladara Omosanya (F/ND/25/3210213), Group 6 member ----------
 /src/main/java/com/inventory/pos/register/ui/CartPanel.java  @USERNAME_ABIBAT   # REG-4
