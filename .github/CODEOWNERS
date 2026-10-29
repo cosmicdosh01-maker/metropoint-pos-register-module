@@ -138,12 +138,12 @@
 /src/main/java/com/inventory/pos/debt/ui/DebtPaymentDialog.java  @USERNAME_IDAMA   # DEBT-5
 
 # ---------- Akukwe Virginia Chizoba (F/ND/25/3210284), Group 7 member ----------
-/src/main/java/com/inventory/pos/debt/service/StatementService.java      @USERNAME_AKUKWE   # DEBT-6
-/src/main/java/com/inventory/pos/debt/service/Statement.java             @USERNAME_AKUKWE   # DEBT-6
-/src/main/java/com/inventory/pos/debt/pdf/StatementPdf.java              @USERNAME_AKUKWE   # DEBT-6
-/src/main/java/com/inventory/pos/debt/ui/StatementDownloads.java         @USERNAME_AKUKWE   # DEBT-6
-/src/test/java/com/inventory/pos/debt/service/StatementServiceTest.java  @USERNAME_AKUKWE   # DEBT-6
-/src/test/java/com/inventory/pos/debt/pdf/StatementPdfTest.java          @USERNAME_AKUKWE   # DEBT-6
+/src/main/java/com/inventory/pos/debt/service/StatementService.java      @akukwevirginia6   # DEBT-6
+/src/main/java/com/inventory/pos/debt/service/Statement.java             @akukwevirginia6   # DEBT-6
+/src/main/java/com/inventory/pos/debt/pdf/StatementPdf.java              @akukwevirginia6   # DEBT-6
+/src/main/java/com/inventory/pos/debt/ui/StatementDownloads.java         @akukwevirginia6   # DEBT-6
+/src/test/java/com/inventory/pos/debt/service/StatementServiceTest.java  @akukwevirginia6   # DEBT-6
+/src/test/java/com/inventory/pos/debt/pdf/StatementPdfTest.java          @akukwevirginia6   # DEBT-6
 
 # ---------- Oyebode Abdulganiu Adebola (F/ND/25/3210194), Group 7 member ----------
 /src/main/resources/META-INF/resources/styles/debt.css  @USERNAME_OYEBODE   # DEBT-7
@@ -191,8 +191,8 @@
 /src/test/java/com/inventory/pos/purchasing/             @USERNAME_MATHEW   # PO-1
 
 # ---------- Balogun Sekinat (F/ND/25/3210095), Group 7 member ----------
-/src/main/java/com/inventory/pos/purchasing/ui/               @USERNAME_BALOGUN   # PO-2
-/src/main/resources/META-INF/resources/styles/purchasing.css  @USERNAME_BALOGUN   # PO-2
+/src/main/java/com/inventory/pos/purchasing/ui/               @sekinat-prog   # PO-2
+/src/main/resources/META-INF/resources/styles/purchasing.css  @sekinat-prog   # PO-2
 
 # ---------- Abdulrasheed Abdulquadri Temilade (F/ND/25/3210308), Group 7 member ----------
 /src/main/java/com/inventory/pos/payables/  @USERNAME_ABDULRASHEED   # PAY-1
