@@ -59,8 +59,8 @@
 /src/main/java/com/inventory/pos/invoices/service/InvoiceService.java      @Ajikeade-Ade   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceFilter.java       @Ajikeade-Ade   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceSummary.java      @Ajikeade-Ade   # INV-1
-/src/main/java/com/inventory/pos/invoices/service/InvoiceDetail.java       @USERNAME_OLOWE   # INV-1
-/src/test/java/com/inventory/pos/invoices/service/InvoiceServiceTest.java  @USERNAME_OLOWE   # INV-1
+/src/main/java/com/inventory/pos/invoices/service/InvoiceDetail.java       @Ajikeade-Ade   # INV-1
+/src/test/java/com/inventory/pos/invoices/service/InvoiceServiceTest.java  @Ajikeade-Ade   # INV-1
 
 # ---------- Williams Fadejimi Eniola (F/ND/25/3210016), Group 6 member ----------
 /src/main/java/com/inventory/pos/invoices/ui/InvoicesView.java   @TWENTY2-22   # INV-2
