@@ -104,7 +104,7 @@
 /src/main/java/com/inventory/pos/customerreturns/ui/               @devbless001   # CRET-2
 /src/main/resources/META-INF/resources/styles/customerreturns.css  @devbless001   # CRET-2
 
-# ---------- Muhammad Adeyemi Olamilekan (F/ND/25/3210414), Group 6 member ----------
+# ---------- Mohammed Ahmed Ayomide ( F/ND/25/3210255), Group 6 member ----------
 /src/main/java/com/inventory/pos/salesreports/service/  @USERNAME_MUHAMMAD   # REP-1
 /src/test/java/com/inventory/pos/salesreports/          @USERNAME_MUHAMMAD   # REP-1
 
@@ -180,7 +180,7 @@
 /src/main/java/com/inventory/pos/vendors/ui/               @godglorygeorge-cmd    # VEN-3
 /src/main/resources/META-INF/resources/styles/vendors.css  @godglorygeorge-cmd   # VEN-3
 
-# ---------- Abdulsalam Mazeed Adedeji (F/ND/25/3210190), Group 7 member ----------
+# ---------- Akinyemi Oluwafemipaul (F/ND/25/3210111), Group 7 member ----------
 /src/main/java/com/inventory/pos/vendorcomms/  @USERNAME_ABDULSALAM   # COM-1
 /src/main/java/com/inventory/pos/contracts/    @USERNAME_ABDULSALAM   # CON-1
 
