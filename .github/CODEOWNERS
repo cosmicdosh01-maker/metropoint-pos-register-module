@@ -27,18 +27,18 @@
 /src/test/java/com/inventory/pos/support/PosDataTest.java                  @cosmicdosh01-maker   # shared file
 
 # ---------- Israel Usman (F/ND/25/3210261), Group 6 group leader ----------
-/src/main/java/com/inventory/pos/shell/MainLayout.java                      @USERNAME_ISRAEL   # SHELL-1
-/src/main/java/com/inventory/pos/shell/NavEntry.java                        @USERNAME_ISRAEL   # SHELL-1
-/src/main/java/com/inventory/pos/shell/Routes.java                          @USERNAME_ISRAEL   # SHELL-1
-/src/main/java/com/inventory/pos/shared/ui/                                 @USERNAME_ISRAEL   # SHELL-2
-/src/main/java/com/inventory/pos/register/service/CheckoutService.java      @USERNAME_ISRAEL   # REG-1
-/src/main/java/com/inventory/pos/register/service/CheckoutRequest.java      @USERNAME_ISRAEL   # REG-1
-/src/main/java/com/inventory/pos/register/service/CartLine.java             @USERNAME_ISRAEL   # REG-1
-/src/test/java/com/inventory/pos/register/service/CheckoutServiceTest.java  @USERNAME_ISRAEL   # REG-1
-/docs/DEMO-SCRIPT.md                                                        @USERNAME_ISRAEL   # QA-2
-/src/main/java/com/inventory/pos/register/ui/PosView.java                   @USERNAME_ISRAEL   # shared file
-/src/main/java/com/inventory/pos/register/ui/RegisterNav.java               @USERNAME_ISRAEL   # shared file
-/src/main/java/com/inventory/pos/invoices/ui/InvoicesNav.java               @USERNAME_ISRAEL   # shared file
+/src/main/java/com/inventory/pos/shell/MainLayout.java                      @Liquidity12   # SHELL-1
+/src/main/java/com/inventory/pos/shell/NavEntry.java                        @Liquidity12   # SHELL-1
+/src/main/java/com/inventory/pos/shell/Routes.java                          @Liquidity12   # SHELL-1
+/src/main/java/com/inventory/pos/shared/ui/                                 @Liquidity12   # SHELL-2
+/src/main/java/com/inventory/pos/register/service/CheckoutService.java      @Liquidity12   # REG-1
+/src/main/java/com/inventory/pos/register/service/CheckoutRequest.java      @Liquidity12   # REG-1
+/src/main/java/com/inventory/pos/register/service/CartLine.java             @Liquidity12   # REG-1
+/src/test/java/com/inventory/pos/register/service/CheckoutServiceTest.java  @Liquidity12   # REG-1
+/docs/DEMO-SCRIPT.md                                                        @Liquidity12   # QA-2
+/src/main/java/com/inventory/pos/register/ui/PosView.java                   @Liquidity12   # shared file
+/src/main/java/com/inventory/pos/register/ui/RegisterNav.java               @Liquidity12   # shared file
+/src/main/java/com/inventory/pos/invoices/ui/InvoicesNav.java               @Liquidity12   # shared file
 
 # ---------- Salami Benjamin Boluwatife (F/ND/25/3210285), Group 6 member ----------
 /src/main/java/com/inventory/pos/register/ui/Cart.java              @USERNAME_SALAMI   # REG-2
