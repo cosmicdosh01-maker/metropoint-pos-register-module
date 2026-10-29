@@ -55,7 +55,7 @@
 /src/main/java/com/inventory/pos/register/ui/CustomItemDialog.java  @USERNAME_UCHE   # REG-6
 /src/main/resources/META-INF/resources/styles/register.css          @USERNAME_UCHE   # REG-7
 
-# ---------- Olowe Samuel Olatunde (F/ND/25/3210174), Group 6 member ----------
+# ---------- Ogundare Omoyemi Victoria (F/nd/25/3210233), Group 6 member ----------
 /src/main/java/com/inventory/pos/invoices/service/InvoiceService.java      @USERNAME_OLOWE   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceFilter.java       @USERNAME_OLOWE   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceSummary.java      @USERNAME_OLOWE   # INV-1
