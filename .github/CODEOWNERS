@@ -150,10 +150,10 @@
 /src/main/java/com/inventory/pos/debt/ui/DebtNav.java   @USERNAME_OYEBODE   # DEBT-7
 
 # ---------- Oladele David Oluwaseun (F/ND/25/3210356), Group 7 member ----------
-/src/main/java/com/inventory/pos/demo/DemoDataSeeder.java                   @oluwaseunoladele461-xyz   # CORE-4
-/src/main/java/com/inventory/pos/inventory/service/ProductService.java      @oluwaseunoladele461-xyz   # STK-1
-/src/main/java/com/inventory/pos/inventory/service/ProductForm.java         @oluwaseunoladele461-xyz   # STK-1
-/src/test/java/com/inventory/pos/inventory/service/ProductServiceTest.java  @oluwaseunoladele461-xyz   # STK-1
+/src/main/java/com/inventory/pos/demo/DemoDataSeeder.java                   @oluwaseunoladele461-spec   # CORE-4
+/src/main/java/com/inventory/pos/inventory/service/ProductService.java      @oluwaseunoladele461-spec   # STK-1
+/src/main/java/com/inventory/pos/inventory/service/ProductForm.java         @oluwaseunoladele461-spec   # STK-1
+/src/test/java/com/inventory/pos/inventory/service/ProductServiceTest.java  @oluwaseunoladele461-spec   # STK-1
 
 # ---------- Amaize Abraham Maxwell (F/ND/25/3210232), Group 7 member ----------
 /src/main/java/com/inventory/pos/inventory/ui/InventoryView.java  @USERNAME_AMAIZE   # STK-2
