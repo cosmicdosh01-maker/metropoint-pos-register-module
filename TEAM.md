@@ -1,6 +1,6 @@
 # Team
 
-Everyone who worked on this project. The exact files each person owns are in CODEOWNERS.md .
+Everyone who worked on this project. The exact files each person owns are in .github/CODEOWNERS .
 
 | # | Name | Matric no. | Group | Role | Work packages |
 |---|---|---|---|---|---|
