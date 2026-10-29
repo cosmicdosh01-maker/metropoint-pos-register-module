@@ -56,7 +56,7 @@ touching anyone else's files. Some people take two small ones. The leads take th
 
 | ID | Piece | Files i own | What i did | Needs first | Owner |
 |---|---|---|---|---|---|
-| INV-1 | Invoice service | `pos/invoices/service/InvoiceService.java`, `InvoiceFilter.java`, `InvoiceSummary.java`, `InvoiceDetail.java`, `test/invoices/service/InvoiceServiceTest.java` | Added a date-range filter to `list(...)`, with tests. | | Olowe Samuel Olatunde (F/ND/25/3210174) |
+| INV-1 | Invoice service | `pos/invoices/service/InvoiceService.java`, `InvoiceFilter.java`, `InvoiceSummary.java`, `InvoiceDetail.java`, `test/invoices/service/InvoiceServiceTest.java` | Added a date-range filter to `list(...)`, with tests. | | Ogundare Omoyemi Victoria (F/nd/25/3210233) |
 | INV-2 | Invoices screen | `pos/invoices/ui/InvoicesView.java` | Sortable columns, and kept the chosen filter when the page reloads. | | Williams Fadejimi Eniola (F/ND/25/3210016) |
 | INV-3 | Payment dialog | `pos/invoices/ui/PaymentDialog.java` | Quick buttons "Pay full balance" and "Pay half". Clearer error messages. | | Williams Fadejimi Eniola (F/ND/25/3210016) |
 | INV-4 | Invoice detail dialog | `pos/invoices/ui/InvoiceDetailDialog.java` | A Print button that uses the browser's print layout. | | Isaac Daniel Ukwuoma (F/ND/25/3210281) |
