@@ -57,7 +57,7 @@
 
 # ---------- Ogundare Omoyemi Victoria (F/nd/25/3210233), Group 6 member ----------
 /src/main/java/com/inventory/pos/invoices/service/InvoiceService.java      @Ajikeade-Ade   # INV-1
-/src/main/java/com/inventory/pos/invoices/service/InvoiceFilter.java       @USERNAME_OLOWE   # INV-1
+/src/main/java/com/inventory/pos/invoices/service/InvoiceFilter.java       @Ajikeade-Ade   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceSummary.java      @USERNAME_OLOWE   # INV-1
 /src/main/java/com/inventory/pos/invoices/service/InvoiceDetail.java       @USERNAME_OLOWE   # INV-1
 /src/test/java/com/inventory/pos/invoices/service/InvoiceServiceTest.java  @USERNAME_OLOWE   # INV-1
