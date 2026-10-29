@@ -181,8 +181,8 @@
 /src/main/resources/META-INF/resources/styles/vendors.css  @godglorygeorge-cmd   # VEN-3
 
 # ---------- Akinyemi Oluwafemipaul (F/ND/25/3210111), Group 7 member ----------
-/src/main/java/com/inventory/pos/vendorcomms/  @paulfx442   # COM-1
-/src/main/java/com/inventory/pos/contracts/    @paulfx442   # CON-1
+/src/main/java/com/inventory/pos/vendorcomms/  @paufx442   # COM-1
+/src/main/java/com/inventory/pos/contracts/    @paufx442   # CON-1
 
 # ---------- Mathew Martha Theresa (F/ND/25/3210161), Group 7 member ----------
 /src/main/java/com/inventory/pos/purchasing/domain/      @USERNAME_MATHEW   # PO-1
