@@ -127,9 +127,9 @@
 /src/test/java/com/inventory/pos/debt/service/DebtServiceTest.java  @USERNAME_OLAOLUWA   # DEBT-1
 
 # ---------- Churchill Samuel Kelechi (F/ND/25/3210263), Group 7 member ----------
-/src/main/java/com/inventory/pos/debt/service/ReminderService.java      @USERNAME_CHURCHILL   # DEBT-3
-/src/main/java/com/inventory/pos/debt/ui/ReminderDialog.java            @USERNAME_CHURCHILL   # DEBT-3
-/src/test/java/com/inventory/pos/debt/service/ReminderServiceTest.java  @USERNAME_CHURCHILL   # DEBT-3
+/src/main/java/com/inventory/pos/debt/service/ReminderService.java      @maverick17-mav   # DEBT-3
+/src/main/java/com/inventory/pos/debt/ui/ReminderDialog.java            @maverick17-mav   # DEBT-3
+/src/test/java/com/inventory/pos/debt/service/ReminderServiceTest.java  @maverick17-mav   # DEBT-3
 
 # ---------- Yekini Abdulrahmon Akorede (F/ND/25/3210076), Group 7 member ----------
 /src/main/java/com/inventory/pos/debt/ui/DebtView.java  @USERNAME_YEKINI   # DEBT-4
