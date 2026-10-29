@@ -40,7 +40,7 @@
 /src/main/java/com/inventory/pos/register/ui/RegisterNav.java               @Liquidity12   # shared file
 /src/main/java/com/inventory/pos/invoices/ui/InvoicesNav.java               @Liquidity12   # shared file
 
-# ---------- Salami Benjamin Boluwatife (F/ND/25/3210285), Group 6 member ----------
+# ---------- Salami Benjamin Boluwatife (F/ND/25/3210285), Group 7 member ----------
 /src/main/java/com/inventory/pos/register/ui/Cart.java              @salamibenbolu-ui   # REG-2
 /src/test/java/com/inventory/pos/register/ui/CartTest.java          @salamibenbolu-ui   # REG-2
 /src/main/java/com/inventory/pos/register/ui/ProductCatalogue.java  @salamibenbolu-ui   # REG-3
