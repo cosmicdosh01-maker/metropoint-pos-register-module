@@ -34,7 +34,7 @@ builds screens that do not exist yet from the lecturer's spec.
 
 Everyone depends on these, so only the leads change them. Everyone else asks for changes by opening an issue.
 
-| ID | Piece | Files you own | What i did | Needs first | Owner |
+| ID | Piece | Files I own | What i did | Owner |
 |---|---|---|---|---|---|
 | SHELL-1 | Shell frame and sidebar | `pos/shell/MainLayout.java`, `NavEntry.java`, `Routes.java` | Made the sidebar slide in on phones. Keep the rule that a screen joins the menu by adding a `NavEntry`, never by editing this class. | | Israel Usman (F/ND/25/3210261) |
 | SHELL-2 | Shared UI toolkit | `pos/shared/ui/*` (`Format`, `Notify`, `Panels`, `FilterChips`, `Forms`, `Downloads`) | Wrote tests for `Format`. Added a short usage example to each class's Javadoc. | | Israel Usman (F/ND/25/3210261) |
