@@ -132,35 +132,3 @@ Who worked on what. Package IDs are explained in [docs/WORK-PACKAGES.md](docs/WO
 | 37 | Abdulrasheed Abdulquadri Temilade | F/ND/25/3210308 | Group 7 | Member | PAY-1 |
 | 38 | Adeshina Quadri Ayomide | F/ND/25/3210138 | Group 7 | Member | VRET-1 |
 
-## Working on it as a team
-
-About 40 people can work on this at once because the code is cut into feature folders, each with its own files,
-tests and stylesheet:
-
-```
-src/main/java/com/inventory/pos/
-  core/        the shared data (entities, repositories)
-  shared/      building blocks every screen uses
-  shell/       the header, the sidebar and how a screen joins the menu
-  register/    POS Register        invoices/   Invoices        debt/       Debt Recovery
-  customers/   Customers           inventory/  Inventory
-  vendors/ purchasing/ payables/ ...   features from the lecturer's spec, not built yet (each has a README)
-```
-
-| Read this | When |
-|---|---|
-| [docs/WORK-PACKAGES.md](docs/WORK-PACKAGES.md) | Pick your piece. 52 packages, each naming the files you own. |
-| [CONTRIBUTING.md](CONTRIBUTING.md) | Before your first push: branches, pull requests, and the rules. |
-| [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) | How the code fits together and how to add a screen. |
-| [docs/HOW-TO-RUN.md](docs/HOW-TO-RUN.md) | Getting it running on your machine. |
-
-`./mvnw test` runs 30 tests, including `ArchitectureTest`, which fails if a package imports something it may not use.
-
-## Not done
-
-- **Login and users.** There is no sign-in, and the header shows a fixed "Cashier" profile. Login belongs to Group 2.
-- **Sending reminders.** The Reminder button writes the message and logs it; copy it into WhatsApp, SMS or email yourself.
-- **Naira in PDFs.** The built-in PDF fonts have no naira sign, so PDFs print amounts as "NGN 1,234.00".
-- **Vendor features** from the lecturer's spec for this group (purchase orders, vendor payables, vendor returns) and
-  customer returns and refunds.
-- **Header search.** The magnifier opens Invoices; the bell opens Debt Recovery.
