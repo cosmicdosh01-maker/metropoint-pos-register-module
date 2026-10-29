@@ -177,8 +177,8 @@
 /src/test/java/com/inventory/pos/vendors/          @USERNAME_ALARAN   # VEN-2
 
 # ---------- George Godglory Praise (F/ND/25/3210058), Group 7 member ----------
-/src/main/java/com/inventory/pos/vendors/ui/               @USERNAME_GEORGE   # VEN-3
-/src/main/resources/META-INF/resources/styles/vendors.css  @USERNAME_GEORGE   # VEN-3
+/src/main/java/com/inventory/pos/vendors/ui/               @godglorygeorge-cmd    # VEN-3
+/src/main/resources/META-INF/resources/styles/vendors.css  @godglorygeorge-cmd   # VEN-3
 
 # ---------- Abdulsalam Mazeed Adedeji (F/ND/25/3210190), Group 7 member ----------
 /src/main/java/com/inventory/pos/vendorcomms/  @USERNAME_ABDULSALAM   # COM-1
