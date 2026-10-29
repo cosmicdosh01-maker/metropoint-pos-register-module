@@ -63,8 +63,8 @@
 /src/test/java/com/inventory/pos/invoices/service/InvoiceServiceTest.java  @USERNAME_OLOWE   # INV-1
 
 # ---------- Williams Fadejimi Eniola (F/ND/25/3210016), Group 6 member ----------
-/src/main/java/com/inventory/pos/invoices/ui/InvoicesView.java   @USERNAME_WILLIAMS   # INV-2
-/src/main/java/com/inventory/pos/invoices/ui/PaymentDialog.java  @USERNAME_WILLIAMS   # INV-3
+/src/main/java/com/inventory/pos/invoices/ui/InvoicesView.java   @TWENTY2-22   # INV-2
+/src/main/java/com/inventory/pos/invoices/ui/PaymentDialog.java  @TWENTY2-22  # INV-3
 
 # ---------- Isaac Daniel Ukwuoma (F/ND/25/3210281), Group 6 member ----------
 /src/main/java/com/inventory/pos/invoices/ui/InvoiceDetailDialog.java  @USERNAME_ISAAC   # INV-4
