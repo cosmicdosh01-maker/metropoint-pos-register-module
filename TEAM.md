@@ -1,6 +1,6 @@
 # Team
 
-Everyone who worked on this project. Package IDs are explained in [WORK-PACKAGES.md](WORK-PACKAGES.md), and the exact files each person owns are in [WHO-OWNS-WHAT.md](WHO-OWNS-WHAT.md).
+Everyone who worked on this project. The exact files each person owns are in CODEOWNERS.md.
 
 | # | Name | Matric no. | Group | Role | Work packages |
 |---|---|---|---|---|---|
