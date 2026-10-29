@@ -3,14 +3,6 @@
 The project is cut into **52 work packages** so that about 40 people can each push their own piece to GitHub without
 touching anyone else's files. Some people take two small ones. The leads take the shared ones (`SHELL`, `CORE`, `QA`).
 
-**How to use this page**
-
-1. Pick a package nobody has taken. Write your name in the **Owner** column and push that one-line change in its own
-   pull request (see [CONTRIBUTING.md](../CONTRIBUTING.md)).
-2. Create a branch called `wp/<ID>-<short-name>`, for example `wp/DEBT-4-debt-view`.
-3. Edit **only the files in your row**. If you need a change in someone else's file, ask them or open an issue. Never edit it yourself.
-4. Do the **first task**, make `./mvnw test` pass, and open a pull request. Then carry on with the stretch ideas in your row's feature folder or ask the lead for the next task.
-
 **Path shortcuts used below**
 
 | Short | Means |
@@ -154,11 +146,3 @@ use are enforced by `ArchitectureTest`.
 
 ---
 
-## Rules that keep 40 people from colliding
-
-- **One file, one owner.** The tables above say who. If a file is in no row, ask a lead before editing it.
-- **New screens add files, they do not edit shared ones.** A new menu item is one new `NavEntry` class. New styling is one new file in `css/`.
-- **Do not import across packages** except where `ArchitectureTest` allows. If you need something another package has, ask for it to be moved to `core` or `shared`.
-- **No new libraries** in `pom.xml` without asking a lead.
-- **Do not rename or move files you do not own.** Renames make everyone's branches conflict.
-- **Small pull requests.** One work package, one pull request, and `./mvnw test` green before you ask for a review.
