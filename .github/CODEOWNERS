@@ -1,0 +1,34 @@
+# Who is who (replace each name below with that person's GitHub username):
+#   lead1 / group7lead = ODDE OPEYEMI SAMUEL (Group 7 leader)
+#   lead2 / group6lead = Israel Usman (Group 6 leader)
+# Section owners are listed per package in docs/WORK-PACKAGES.md and in the README team table.
+
+# TEMPLATE. Replace the names with real GitHub usernames and remove the leading "# " to switch a line on.
+# GitHub then asks the named people to review any pull request that touches that folder.
+# Order matters: the last matching line wins.
+
+# Shared parts: leads only
+# /src/main/java/com/inventory/pos/shell/                       lead1 lead2
+# /src/main/java/com/inventory/pos/shared/                      lead1 lead2
+# /src/main/java/com/inventory/pos/core/                        lead1 lead2
+# /src/main/resources/META-INF/resources/styles/base.css        lead1 lead2
+# /pom.xml                                                      lead1 lead2
+# /.github/                                                     lead1 lead2
+
+# Group 6
+# /src/main/java/com/inventory/pos/register/                    group6lead
+# /src/main/java/com/inventory/pos/invoices/                    group6lead
+# /src/main/java/com/inventory/pos/customers/                   group6lead
+# /src/main/java/com/inventory/pos/customerreturns/             group6lead
+# /src/main/java/com/inventory/pos/salesreports/                group6lead
+# /src/main/java/com/inventory/pos/loyalty/                     group6lead
+
+# Group 7
+# /src/main/java/com/inventory/pos/debt/                        group7lead
+# /src/main/java/com/inventory/pos/inventory/                   group7lead
+# /src/main/java/com/inventory/pos/vendors/                     group7lead
+# /src/main/java/com/inventory/pos/vendorcomms/                 group7lead
+# /src/main/java/com/inventory/pos/purchasing/                  group7lead
+# /src/main/java/com/inventory/pos/payables/                    group7lead
+# /src/main/java/com/inventory/pos/vendorreturns/               group7lead
+# /src/main/java/com/inventory/pos/contracts/                   group7lead
