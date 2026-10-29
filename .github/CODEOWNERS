@@ -101,8 +101,8 @@
 /src/test/java/com/inventory/pos/customerreturns/             @USERNAME_IKONAGBON   # CRET-1
 
 # ---------- Adeyemi Blessing Adedamola (F/ND/25/3210080), Group 6 member ----------
-/src/main/java/com/inventory/pos/customerreturns/ui/               @USERNAME_ADEYEMI   # CRET-2
-/src/main/resources/META-INF/resources/styles/customerreturns.css  @USERNAME_ADEYEMI   # CRET-2
+/src/main/java/com/inventory/pos/customerreturns/ui/               @devbless001   # CRET-2
+/src/main/resources/META-INF/resources/styles/customerreturns.css  @devbless001   # CRET-2
 
 # ---------- Muhammad Adeyemi Olamilekan (F/ND/25/3210414), Group 6 member ----------
 /src/main/java/com/inventory/pos/salesreports/service/  @USERNAME_MUHAMMAD   # REP-1
