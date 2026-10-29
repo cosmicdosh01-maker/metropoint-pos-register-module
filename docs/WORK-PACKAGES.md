@@ -22,9 +22,7 @@ touching anyone else's files. Some people take two small ones. The leads take th
 
 ## Existing screens
 
-### SHELL: the frame and shared parts (leads only)
-
-Everyone depends on these, so only the leads change them. Everyone else asks for changes by opening an issue.
+### SHELL: the frame and shared parts
 
 | ID | Piece | Files I own | What i did | Needs First | Owner |
 |---|---|---|---|---|---|
@@ -33,9 +31,7 @@ Everyone depends on these, so only the leads change them. Everyone else asks for
 | SHELL-3 | Base styling | `css/base.css` | Compared every screen with the Figma frames and fix spacing and colours. Check text contrast. | | Kpokonu David Odunayo (F/ND/25/3210048) |
 | SHELL-4 | PDF toolkit | `pos/shared/pdf/Pdf.java` | Embeded a font with the naira sign so PDFs print ₦ instead of "NGN". | | Kpokonu David Odunayo (F/ND/25/3210048) |
 
-### CORE: the data everyone shares (leads only)
-
-A change here can break every screen, so changes are small, tested, and announced.
+### CORE: the data everyone shares
 
 | ID | Piece | Files you own | First task | Needs first | Owner |
 |---|---|---|---|---|---|
