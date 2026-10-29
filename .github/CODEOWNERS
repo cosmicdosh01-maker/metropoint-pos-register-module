@@ -95,10 +95,10 @@
 /src/main/java/com/inventory/pos/customers/ui/CustomerHistoryDialog.java        @codecrushcode   # CUS-4
 
 # ---------- Ikonagbon Faith Osose (F/ND/25/3210005), Group 6 member ----------
-/src/main/java/com/inventory/pos/customerreturns/domain/      @USERNAME_IKONAGBON   # CRET-1
-/src/main/java/com/inventory/pos/customerreturns/repository/  @USERNAME_IKONAGBON   # CRET-1
-/src/main/java/com/inventory/pos/customerreturns/service/     @USERNAME_IKONAGBON   # CRET-1
-/src/test/java/com/inventory/pos/customerreturns/             @USERNAME_IKONAGBON   # CRET-1
+/src/main/java/com/inventory/pos/customerreturns/domain/      @faith-1439   # CRET-1
+/src/main/java/com/inventory/pos/customerreturns/repository/  @faith-1439   # CRET-1
+/src/main/java/com/inventory/pos/customerreturns/service/     @faith-1439   # CRET-1
+/src/test/java/com/inventory/pos/customerreturns/             @faith-1439   # CRET-1
 
 # ---------- Adeyemi Blessing Adedamola (F/ND/25/3210080), Group 6 member ----------
 /src/main/java/com/inventory/pos/customerreturns/ui/               @devbless001   # CRET-2
