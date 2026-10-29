@@ -91,8 +91,8 @@
 /src/main/java/com/inventory/pos/customers/ui/CustomerDialog.java  @USERNAME_AFOLABI   # CUS-3
 
 # ---------- Adebayo Adebimpe Latifat (F/ND/25/3210362), Group 6 member ----------
-/src/main/java/com/inventory/pos/customers/service/CustomerHistoryService.java  @USERNAME_ADEBAYO   # CUS-4
-/src/main/java/com/inventory/pos/customers/ui/CustomerHistoryDialog.java        @USERNAME_ADEBAYO   # CUS-4
+/src/main/java/com/inventory/pos/customers/service/CustomerHistoryService.java  @codecrushcode  # CUS-4
+/src/main/java/com/inventory/pos/customers/ui/CustomerHistoryDialog.java        @codecrushcode   # CUS-4
 
 # ---------- Ikonagbon Faith Osose (F/ND/25/3210005), Group 6 member ----------
 /src/main/java/com/inventory/pos/customerreturns/domain/      @USERNAME_IKONAGBON   # CRET-1
