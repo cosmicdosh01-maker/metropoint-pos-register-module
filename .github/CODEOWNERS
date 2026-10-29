@@ -164,9 +164,9 @@
 /src/main/java/com/inventory/pos/inventory/ui/ProductDialog.java  @josnifemiodeyemi989-dotcom   # STK-3
 
 # ---------- Salaudeen Abdul Malik Adeniyi (F/ND/25/3210332), Group 7 member ----------
-/src/main/java/com/inventory/pos/inventory/domain/StockMovement.java      @USERNAME_SALAUDEEN   # STK-4
-/src/main/java/com/inventory/pos/inventory/service/StockService.java      @USERNAME_SALAUDEEN   # STK-4
-/src/main/java/com/inventory/pos/inventory/ui/StockAdjustmentDialog.java  @USERNAME_SALAUDEEN   # STK-4
+/src/main/java/com/inventory/pos/inventory/domain/StockMovement.java      @salaudeenabdulmalik27-igtm   # STK-4
+/src/main/java/com/inventory/pos/inventory/service/StockService.java      @salaudeenabdulmalik27-igtm   # STK-4
+/src/main/java/com/inventory/pos/inventory/ui/StockAdjustmentDialog.java  @salaudeenabdulmalik27-igtm   # STK-4
 
 # ---------- Oyewo Omotolani Emmanuel (F/ND/25/3210191), Group 7 member ----------
 /src/main/java/com/inventory/pos/vendors/domain/      @USERNAME_OYEWO   # VEN-1
