@@ -89,7 +89,7 @@ touching anyone else's files. Some people take two small ones. The leads take th
 | ID | Piece | Files i own | What i did | Needs first | Owner |
 |---|---|---|---|---|---|
 | STK-1 | Product service | `pos/inventory/service/ProductService.java`, `ProductForm.java`, `test/inventory/service/ProductServiceTest.java` | Added `lowStock(threshold)` with tests. | | Oladele David Oluwaseun (F/ND/25/3210356) |
-| STK-2 | Inventory screen | `pos/inventory/ui/InventoryView.java`, `InventoryNav.java`, `css/inventory.css` | Highlight low-stock rows, and added a "low stock only" chip. | STK-1 | Amaize Abraham Maxwell (F/ND/25/3210232) |
+| STK-2 | Inventory screen | `pos/inventory/ui/InventoryView.java`, `InventoryNav.java`, `css/inventory.css` | Highlight low-stock rows, and added a "low stock only" chip. | STK-1 | OLUWASEGUN EMMANUEL TOLUWANI (F/ND/25/321301) |
 | STK-3 | Product dialog | `pos/inventory/ui/ProductDialog.java` | Warning before saving a price of zero. Shows which invoices used the product. | | Odeyemi Joseph Ayomide (F/ND/25/3210205) |
 | STK-4 | Stock adjustments | new `pos/inventory/domain/StockMovement.java`, `pos/inventory/service/StockService.java`, `pos/inventory/ui/StockAdjustmentDialog.java` | Records every change to stock (sale, delivery, adjustment) in a log, with an "Adjust stock" dialog (spec: real-time inventory tracking). | | Salaudeen Abdul Malik Adeniyi (F/ND/25/3210332) |
 
