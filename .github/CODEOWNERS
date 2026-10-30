@@ -156,9 +156,9 @@
 /src/test/java/com/inventory/pos/inventory/service/ProductServiceTest.java  @oluwaseunoladele461-spec   # STK-1
 
 # ---------- OLUWASEGUN EMMANUEL TOLUWANI (F/ND/25/321301), Group 7 member ----------
-/src/main/java/com/inventory/pos/inventory/ui/InventoryView.java  @Emmykeys001!   # STK-2
-/src/main/java/com/inventory/pos/inventory/ui/InventoryNav.java   @Emmykeys001!   # STK-2
-/src/main/resources/META-INF/resources/styles/inventory.css       @Emmykeys001!   # STK-2
+/src/main/java/com/inventory/pos/inventory/ui/InventoryView.java  @Emmykeys001   # STK-2
+/src/main/java/com/inventory/pos/inventory/ui/InventoryNav.java   @Emmykeys001   # STK-2
+/src/main/resources/META-INF/resources/styles/inventory.css       @Emmykeys001   # STK-2
 
 # ---------- Odeyemi Joseph Ayomide (F/ND/25/3210205), Group 7 member ----------
 /src/main/java/com/inventory/pos/inventory/ui/ProductDialog.java  @josnifemiodeyemi989-dotcom   # STK-3
