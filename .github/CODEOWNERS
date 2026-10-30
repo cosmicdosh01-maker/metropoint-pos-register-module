@@ -105,8 +105,8 @@
 /src/main/resources/META-INF/resources/styles/customerreturns.css  @devbless001   # CRET-2
 
 # ---------- Mohammed Ahmed Ayomide ( F/ND/25/3210255), Group 6 member ----------
-/src/main/java/com/inventory/pos/salesreports/service/  @USERNAME_MUHAMMAD   # REP-1
-/src/test/java/com/inventory/pos/salesreports/          @USERNAME_MUHAMMAD   # REP-1
+/src/main/java/com/inventory/pos/salesreports/service/  @Ahmed12-Ay # REP-1
+/src/test/java/com/inventory/pos/salesreports/          @Ahmed12-Ay  # REP-1
 
 # ---------- Obioma Ugochukwu Emmanuel (F/ND/25/3210351), Group 6 member ----------
 /src/main/java/com/inventory/pos/salesreports/ui/               @uemmanuel396   # REP-2
