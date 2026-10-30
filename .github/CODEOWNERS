@@ -169,8 +169,8 @@
 /src/main/java/com/inventory/pos/inventory/ui/StockAdjustmentDialog.java  @salaudeenabdulmalik27-igtm   # STK-4
 
 # ---------- Oyewo Omotolani Emmanuel (F/ND/25/3210191), Group 7 member ----------
-/src/main/java/com/inventory/pos/vendors/domain/      @oyewoomotolani65-cpu!  # VEN-1
-/src/main/java/com/inventory/pos/vendors/repository/  @oyewoomotolani65-cpu!  # VEN-1
+/src/main/java/com/inventory/pos/vendors/domain/      @oyewoomotolani65-cpu  # VEN-1
+/src/main/java/com/inventory/pos/vendors/repository/  @oyewoomotolani65-cpu  # VEN-1
 
 # ---------- Alaran Aishat Ololade (F/ND/25/3210293), Group 7 member ----------
 /src/main/java/com/inventory/pos/vendors/service/  @USERNAME_ALARAN   # VEN-2
