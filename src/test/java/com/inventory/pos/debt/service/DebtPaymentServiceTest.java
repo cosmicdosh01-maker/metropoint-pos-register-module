@@ -11,6 +11,7 @@ import java.util.List;
 
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
+import com.inventory.pos.core.domain.Invoice;
 
 class DebtPaymentServiceTest extends PosDataTest {
 
@@ -149,5 +150,24 @@ class DebtPaymentServiceTest extends PosDataTest {
         assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("10.00"),
                 PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, "INV-1"))
                 .isInstanceOf(BusinessException.class).hasMessageContaining("already fully paid");
+    }
+    @Test
+    void savedInvoiceCanBeFetchedUpdatedAndQueried() {
+        // SAVE
+        invoices.save(overdue("INV-DB", ada, 5, "100.00"));
+
+        // FETCH
+        List<Invoice> found = invoices.findByCustomer(ada.getId());
+        assertThat(found).extracting(Invoice::getNumber).contains("INV-DB");
+
+        // UPDATE (a payment changes the invoice balance)
+        paymentService.recordPayment(ada.getId(), new BigDecimal("40.00"), PaymentMethod.CASH,
+                "Practical 6", AllocationMode.SPECIFIC_INVOICE, "INV-DB");
+
+        // QUERY (read it again from the database)
+        Invoice reloaded = invoices.findByCustomer(ada.getId()).stream()
+                .filter(i -> "INV-DB".equals(i.getNumber())).findFirst().orElseThrow();
+        assertThat(reloaded.balance()).isEqualByComparingTo("60");
+        assertThat(debtService.overview().recovered()).isEqualByComparingTo("40");
     }
 }
