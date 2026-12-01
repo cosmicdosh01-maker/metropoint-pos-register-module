@@ -60,4 +60,94 @@ class DebtPaymentServiceTest extends PosDataTest {
         assertThat(debtService.overview().outstanding()).isEqualByComparingTo("100");
         assertThat(debtService.overview().recovered()).isEqualByComparingTo("0");
     }
+
+    // ---- DEBT-2: choose "oldest first" or "pay this invoice" ----
+
+    @Test
+    void oldestFirstModeBehavesLikeTheDefault() {
+        invoices.save(overdue("INV-OLD", ada, 10, "100.00"));
+        invoices.save(overdue("INV-NEW", ada, 3, "200.00"));
+
+        DebtPaymentResult result = paymentService.recordPayment(ada.getId(), new BigDecimal("150.00"),
+                PaymentMethod.CASH, null, AllocationMode.OLDEST_FIRST, null);
+
+        assertThat(result.allocations()).extracting(PaymentAllocation::invoiceNumber)
+                .containsExactly("INV-OLD", "INV-NEW");
+        assertThat(result.remainingDebt()).isEqualByComparingTo("150");
+    }
+
+    @Test
+    void payThisInvoiceOnlyTouchesThatInvoice() {
+        invoices.save(overdue("INV-OLD", ada, 10, "100.00"));
+        invoices.save(overdue("INV-NEW", ada, 3, "200.00"));
+
+        DebtPaymentResult result = paymentService.recordPayment(ada.getId(), new BigDecimal("150.00"),
+                PaymentMethod.CASH, "Paying the newer one", AllocationMode.SPECIFIC_INVOICE, "INV-NEW");
+
+        assertThat(result.allocations()).hasSize(1);
+        assertThat(result.allocations().get(0).invoiceNumber()).isEqualTo("INV-NEW");
+        assertThat(result.allocations().get(0).applied()).isEqualByComparingTo("150");
+        assertThat(result.allocations().get(0).remainingBalance()).isEqualByComparingTo("50");
+        // INV-OLD (100) is untouched, INV-NEW has 50 left.
+        assertThat(result.remainingDebt()).isEqualByComparingTo("150");
+        assertThat(debtService.overview().outstanding()).isEqualByComparingTo("150");
+    }
+
+    @Test
+    void payThisInvoicePreviewChangesNothing() {
+        invoices.save(overdue("INV-1", ada, 10, "100.00"));
+
+        List<PaymentAllocation> preview = paymentService.preview(ada.getId(), new BigDecimal("40.00"),
+                AllocationMode.SPECIFIC_INVOICE, "INV-1");
+
+        assertThat(preview).hasSize(1);
+        assertThat(preview.get(0).remainingBalance()).isEqualByComparingTo("60");
+        assertThat(debtService.overview().outstanding()).isEqualByComparingTo("100");
+    }
+
+    @Test
+    void payThisInvoiceCanClearItExactly() {
+        invoices.save(overdue("INV-OLD", ada, 10, "100.00"));
+        invoices.save(overdue("INV-NEW", ada, 3, "200.00"));
+
+        DebtPaymentResult result = paymentService.recordPayment(ada.getId(), new BigDecimal("200.00"),
+                PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, "INV-NEW");
+
+        assertThat(result.allocations().get(0).remainingBalance()).isEqualByComparingTo("0");
+        assertThat(result.remainingDebt()).isEqualByComparingTo("100");
+    }
+
+    @Test
+    void payThisInvoiceCannotExceedThatInvoicesBalance() {
+        invoices.save(overdue("INV-OLD", ada, 10, "100.00"));
+        invoices.save(overdue("INV-NEW", ada, 3, "200.00"));
+
+        // The customer owes 300 in total, but INV-OLD only has 100 left.
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("150.00"),
+                PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, "INV-OLD"))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("more than");
+    }
+
+    @Test
+    void payThisInvoiceNeedsARealInvoice() {
+        invoices.save(overdue("INV-1", ada, 10, "100.00"));
+
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("10.00"),
+                PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, null))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("Choose");
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("10.00"),
+                PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, "INV-NOPE"))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("not found");
+    }
+
+    @Test
+    void anAlreadyPaidInvoiceCannotBePaidAgain() {
+        invoices.save(overdue("INV-1", ada, 10, "100.00"));
+        paymentService.recordPayment(ada.getId(), new BigDecimal("100.00"), PaymentMethod.CASH, null,
+                AllocationMode.SPECIFIC_INVOICE, "INV-1");
+
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("10.00"),
+                PaymentMethod.CASH, null, AllocationMode.SPECIFIC_INVOICE, "INV-1"))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("already fully paid");
+    }
 }
