@@ -170,4 +170,28 @@ class DebtPaymentServiceTest extends PosDataTest {
         assertThat(reloaded.balance()).isEqualByComparingTo("60");
         assertThat(debtService.overview().recovered()).isEqualByComparingTo("40");
     }
+    @Test
+    void rejectsNegativeAmountAndUnknownCustomer() {
+        invoices.save(overdue("INV-Z", ada, 5, "100.00"));
+
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("-5.00"),
+                PaymentMethod.CASH, null))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("greater than zero");
+        assertThatThrownBy(() -> paymentService.recordPayment(999999L, new BigDecimal("10.00"),
+                PaymentMethod.CASH, null))
+                .isInstanceOf(BusinessException.class).hasMessageContaining("Customer not found");
+    }
+
+    @Test
+    void aValidPaymentStillWorksAfterAnInvalidOne() {
+        invoices.save(overdue("INV-OK", ada, 5, "100.00"));
+
+        assertThatThrownBy(() -> paymentService.recordPayment(ada.getId(), new BigDecimal("500.00"),
+                PaymentMethod.CASH, null))
+                .isInstanceOf(BusinessException.class);
+
+        DebtPaymentResult result = paymentService.recordPayment(ada.getId(), new BigDecimal("100.00"),
+                PaymentMethod.CASH, null);
+        assertThat(result.remainingDebt()).isEqualByComparingTo("0");
+    }
 }
