@@ -73,3 +73,26 @@
   .pos-page { grid-template-columns: minmax(0, 1fr); }
   .pos-page .cart-panel { position: static; max-height: none; }
 }
+/* REG-7: tablet layout (768 px) */
+@media (max-width: 768px) {
+  .pos-page { gap: 16px; }
+  .pos-page .product-grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 12px; }
+  .pos-page .product-card { min-height: 132px; padding: 16px; }
+  .pos-page .product-name { font-size: 15px; }
+  .pos-page .product-add { font-size: 13px; }
+  .pos-page .cart-header,
+  .pos-page .cart-footer { padding-left: 16px; padding-right: 16px; }
+  .pos-page .cart-lines { padding: 4px 16px; }
+  .pos-page .cart-line { gap: 12px; padding: 14px 0; }
+}
+
+/* REG-7: bigger touch targets (44 px minimum) on tablets and touch screens */
+@media (max-width: 768px), (pointer: coarse) {
+  .pos-page vaadin-button.stepper { min-width: 44px; width: 44px; height: 44px; }
+  .pos-page vaadin-button.stepper vaadin-icon { width: 16px; height: 16px; }
+  .pos-page .cart-line vaadin-button.icon-button { min-width: 44px; width: 44px; height: 44px; }
+  .pos-page .cart-line vaadin-button.icon-button vaadin-icon { width: 18px; height: 18px; }
+  .pos-page .stepper-value { min-width: 30px; font-size: 15px; }
+  .pos-page vaadin-button.checkout-button { height: 52px; font-size: 16px; }
+  .pos-page vaadin-big-decimal-field.discount-field { width: 160px; }
+}
